@@ -1,0 +1,1 @@
+const input=document.querySelector('#search');const button=document.querySelector('#searchBtn');button.addEventListener('click',()=>{const value=input.value.trim();if(value){document.querySelector('#explore').scrollIntoView({behavior:'smooth'});button.textContent='Showing results';setTimeout(()=>button.textContent='Search',1200)}});
