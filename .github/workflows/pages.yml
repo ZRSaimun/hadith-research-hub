@@ -19,6 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Compile TypeScript UI
+        run: npx --yes -p typescript tsc --target ES2020 --module none --outFile prayer-journey.js prayer-journey.ts
       - name: Validate site with Python
         run: python3 tools/validate_site.py
       - uses: actions/upload-pages-artifact@v3
