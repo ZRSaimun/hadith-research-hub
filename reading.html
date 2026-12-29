@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hadith Reader · Hadith Research Hub</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+.reader{max-width:980px;margin:auto;padding:54px 5vw}
+.reader-head{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-bottom:30px}
+.back{color:var(--green);font-weight:800;text-decoration:none}
+.reader h1{font:700 clamp(2.2rem,6vw,4rem)/1 Georgia,serif;margin:8px 0}
+.reader-intro{color:var(--muted);max-width:720px}
+.reader-nav{display:flex;gap:10px;overflow:auto;margin:24px 0 30px;padding-bottom:4px}
+.reader-nav a{white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:10px 15px;color:var(--ink);text-decoration:none;background:var(--paper)}
+.reader-nav a.active{background:var(--green);color:white;border-color:var(--green)}
+.hadith-card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 8px 24px rgba(43,55,45,.06)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;color:var(--muted);font-size:.85rem;font-weight:700}
+.meta span{background:var(--wash);border-radius:999px;padding:6px 9px}
+.arabic{font-family:serif;font-size:1.8rem;line-height:1.9;text-align:right;direction:rtl;margin:20px 0 10px}
+.translit{font-style:italic;color:var(--muted);line-height:1.6}
+.translation{margin-top:16px;line-height:1.7}
+.translation h3{font-size:.82rem;text-transform:uppercase;letter-spacing:.08em;color:var(--green);margin:14px 0 4px}
+.source{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:.9rem}
+.status{color:var(--muted);font-size:.82rem;margin-top:12px}
+.empty{padding:25px;background:var(--wash);border-radius:14px}
+@media(max-width:650px){.reader{padding:35px 4vw}.reader-head{align-items:flex-start}.hadith-card{padding:18px}.arabic{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<header class="top"><a class="brand" href="./">Hadith Research Hub<span>علم الحديث</span></a><nav><a href="./">Home</a><a href="library.html">Reading library</a></nav><button id="lang">عربي / বাংলা</button></header>
+<main class="reader">
+<div class="reader-head"><div><p class="eyebrow">MOBILE READER</p><h1 id="title">Reading folder</h1><p id="intro" class="reader-intro"></p></div><a class="back" href="library.html">← Folders</a></div>
+<nav class="reader-nav" aria-label="Reading folders">
+<a data-folder="after-salah" href="reading.html?folder=after-salah">After Salah</a>
+<a data-folder="family" href="reading.html?folder=family">Family Gathering</a>
+<a data-folder="dua" href="reading.html?folder=dua">Du'a Library</a>
+</nav>
+<section id="cards" aria-live="polite"><p class="empty">Loading the readings…</p></section>
+</main>
+<footer><span>Hadith Research Hub</span><span>Verification before publication</span></footer>
+<script src="reading.js"></script>
+</body>
+</html>
