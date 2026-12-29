@@ -1,0 +1,25 @@
+{
+  "surah_number": 1,
+  "surah_name": "Al-Fatihah",
+  "revelation_place": "Meccan",
+  "ayah_count": 7,
+  "source": {
+    "provider": "Quran.com for initial verse-key verification",
+    "arabic_text_provider": "Tanzil Uthmani text to be imported unchanged",
+    "source_url": "https://quran.com/al-fatihah"
+  },
+  "ayahs": [
+    {"verse_key":"1:1","arabic":"بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ","topics":["Allah","mercy","opening"]},
+    {"verse_key":"1:2","arabic":"الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ","topics":["praise","lordship"]},
+    {"verse_key":"1:3","arabic":"الرَّحْمَٰنِ الرَّحِيمِ","topics":["mercy"]},
+    {"verse_key":"1:4","arabic":"مَالِكِ يَوْمِ الدِّينِ","topics":["Hereafter","accountability"]},
+    {"verse_key":"1:5","arabic":"إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ","topics":["worship","help","salah"]},
+    {"verse_key":"1:6","arabic":"اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ","topics":["guidance","dua"]},
+    {"verse_key":"1:7","arabic":"صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ","topics":["guidance","righteousness","misguidance"]}
+  ],
+  "linked_hadith": ["bukhari-0001"],
+  "linked_sections": ["Kalimah and Iman","Salah","Ilm and Dhikr","Ikhlas"],
+  "translation_status": "translator selection pending",
+  "tafsir_status": "classical tafsir comparison pending",
+  "verification_status": "Arabic verse keys and text are an initial research record; final Tanzil hash verification pending"
+}
