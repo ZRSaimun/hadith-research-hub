@@ -1,0 +1,28 @@
+{
+  "id": "quran-66-6",
+  "verse_key": "66:6",
+  "surah_number": 66,
+  "surah_name": "At-Tahrim",
+  "ayah_number": 6,
+  "arabic_source": {
+    "provider": "Tanzil",
+    "script": "Uthmani",
+    "status": "source-to-be-imported-and-hash-verified",
+    "source_url": "https://tanzil.net/docs/download"
+  },
+  "translations": {
+    "en": {
+      "text": "O believers! Protect yourselves and your families from a Fire whose fuel is people and stones.",
+      "translator": "To be selected and displayed"
+    },
+    "bn": {
+      "text": "নির্ভরযোগ্য বাংলা অনুবাদ যাচাই করে প্রকাশ করতে হবে।",
+      "translator": "To be selected and displayed"
+    }
+  },
+  "topic_tags": ["family", "iman", "teaching", "responsibility"],
+  "linked_hadith": ["bukhari-0001", "family-teaching-bukhari-6008"],
+  "link_type": "thematic",
+  "verification_status": "research anchor; full Arabic and translation import pending",
+  "editorial_note": "The Ayah will be shown with its surrounding context and separate tafsir references."
+}
