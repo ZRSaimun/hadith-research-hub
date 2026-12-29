@@ -19,6 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Validate site with Python
+        run: python3 tools/validate_site.py
       - uses: actions/upload-pages-artifact@v3
         with:
           name: github-pages
