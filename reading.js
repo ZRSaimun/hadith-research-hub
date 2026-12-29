@@ -9,6 +9,7 @@ const fallbackReadings = [
   {"id":"dua-travel-001","collection":"Jami at-Tirmidhi","reference":"3447","category":"Du'a","theme":"Travel","arabic":"سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ","transliteration":"Subhanalladhi sakhkhara lana hadha wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun.","english":"Glory be to the One Who has subjected this for us, as we could not have done so ourselves, and surely to our Lord we will return.","bangla":"পবিত্র সেই সত্তা, যিনি এটিকে আমাদের অধীন করে দিয়েছেন, অথচ আমরা নিজেরা তা করতে সক্ষম ছিলাম না। আর নিশ্চয়ই আমরা আমাদের প্রতিপালকের কাছেই ফিরে যাব।","practice":"Open the full travel Du'a, including the request for righteousness, ease and protection for the family.","status":"Source identified; full Arabic and parallel references are pending."}
 ];
 const descriptions = {
+  "maghrib":"Start with the established post-prayer dhikr, then read the short Hadith and Du'a cards. These are not claimed to be Maghrib-only unless the source explicitly says so.",
   "after-salah":"Short, source-linked adhkar and Du'a to read after the obligatory prayer.",
   "family":"Short readings for a family ta'lim circle, teaching and remembrance.",
   "dua":"Daily supplications, beginning with the travel Du'a."
@@ -18,7 +19,7 @@ const folder = params.get("folder") || "after-salah";
 const title = document.getElementById("title");
 const intro = document.getElementById("intro");
 const cards = document.getElementById("cards");
-const names = {"after-salah":"After Salah","family":"Family Gathering","dua":"Du'a Library"};
+const names = {"after-salah":"After Salah","maghrib":"After Maghrib Salah","family":"Family Gathering","dua":"Du'a Library"};
 title.textContent = names[folder] || "Reading folder";
 intro.textContent = descriptions[folder] || descriptions["after-salah"];
 document.querySelectorAll("[data-folder]").forEach(a => {
@@ -41,7 +42,7 @@ async function load() {
     if (response.ok) records = await response.json();
   } catch (error) {}
   const selected = records.filter(r => {
-    if (folder === "after-salah") return r.category === "After Salah";
+    if (folder === "after-salah" || folder === "maghrib") return r.category === "After Salah";
     if (folder === "family") return r.category === "Family Gathering";
     return r.category === "Du'a";
   });
