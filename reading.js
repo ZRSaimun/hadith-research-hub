@@ -29,6 +29,13 @@ intro.textContent = descriptions[folder] || descriptions["after-salah"];
 document.querySelectorAll("[data-folder]").forEach(a => {
   if (a.dataset.folder === folder) a.classList.add("active");
 });
+const prayerGuidance = {
+  fajr: '<div class="empty"><strong>Prayer-specific guidance:</strong> Pray the two brief Sunnah rakahs before the obligatory Fajr prayer. They are described as better than the world and what it contains. <a href="https://sunnah.com/muslim:725a" target="_blank" rel="noopener">Sahih Muslim 725a</a></div>',
+  dhuhr: '<div class="empty"><strong>Prayer-specific guidance:</strong> The Prophet ﷺ is reported to have prayed Sunnah rakahs before and after Dhuhr. The exact number has more than one report, so variants will be displayed separately rather than forcing one format. <a href="https://sunnah.com/bukhari:937" target="_blank" rel="noopener">Sahih al-Bukhari 937</a> · <a href="https://sunnah.com/tirmidhi:598" target="_blank" rel="noopener">Jami at-Tirmidhi 598</a></div>',
+  asr: '<div class="empty"><strong>Prayer-specific guidance:</strong> Protect the Asr prayer. Do not present an optional prayer after Asr as a routine Sunnah, because the Prophet ﷺ prohibited prayer after Asr until sunset, with details to be studied separately. <a href="https://sunnah.com/bukhari:586" target="_blank" rel="noopener">Sahih al-Bukhari 586</a></div>',
+  maghrib: '<div class="empty"><strong>Prayer-specific guidance:</strong> Two Sunnah rakahs after Maghrib are reported, and the Prophet ﷺ prayed them at home in the cited narration. Read the general post-prayer dhikr below as well. <a href="https://sunnah.com/bukhari:937" target="_blank" rel="noopener">Sahih al-Bukhari 937</a></div>',
+  isha: '<div class="empty"><strong>Prayer-specific guidance:</strong> Two Sunnah rakahs after Isha are reported. Witr is a separate night prayer and will have its own verified section. <a href="https://sunnah.com/bukhari:937" target="_blank" rel="noopener">Sahih al-Bukhari 937</a></div>'
+};
 function card(r) {
   return `<article class="hadith-card">
     <div class="meta"><span>${r.collection}</span><span>Hadith ${r.reference}</span><span>${r.theme}</span></div>
@@ -50,6 +57,6 @@ async function load() {
     if (folder === "family") return r.category === "Family Gathering";
     return r.category === "Du'a";
   });
-  cards.innerHTML = selected.length ? selected.map(card).join("") : '<p class="empty">No readings are published in this folder yet.</p>';
+  cards.innerHTML = (prayerGuidance[folder] || '') + (selected.length ? selected.map(card).join('') : '<p class="empty">No readings are published in this folder yet.</p>');
 }
 load();
