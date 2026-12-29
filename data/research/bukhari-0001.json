@@ -1,0 +1,48 @@
+{
+  "id": "bukhari-0001",
+  "sequence": 1,
+  "title": "Deeds are judged by intentions",
+  "source_record": {
+    "collection": "Sahih al-Bukhari",
+    "compiler": "Imam Muhammad ibn Isma'il al-Bukhari",
+    "book": "Revelation",
+    "chapter": "How the Divine Revelation started being revealed to Allah's Messenger",
+    "hadith_number": "1",
+    "supplied_pdf": "SahihAl-bukhariVol.1-Ahadith1-875.pdf",
+    "supplied_pdf_page": 46,
+    "public_reference": "https://sunnah.com/bukhari:1"
+  },
+  "matn_ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ هِجْرَتُهُ إِلَى دُنْيَا يُصِيبُهَا أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ",
+  "translation_en": "The reward of deeds depends upon the intentions, and every person will get the reward according to what he has intended. Whoever emigrated for worldly benefits or to marry a woman, his emigration was for what he emigrated for.",
+  "translation_bn": "কাজের ফল নিয়তের ওপর নির্ভরশীল এবং প্রত্যেক ব্যক্তি তার নিয়ত অনুযায়ী ফল পাবে। যে ব্যক্তি দুনিয়াবি সুবিধা লাভের জন্য অথবা কোনো নারীকে বিয়ে করার জন্য হিজরত করেছে, তার হিজরত সেই উদ্দেশ্যেই গণ্য হবে।",
+  "bukhari_isnad_ar": "الحميدي عبد الله بن الزبير، عن سفيان، عن يحيى بن سعيد الأنصاري، عن محمد بن إبراهيم التيمي، عن علقمة بن وقاص الليثي، عن عمر بن الخطاب، عن رسول الله صلى الله عليه وسلم",
+  "bukhari_chain": ["Al-Humaydi Abdullah ibn al-Zubayr", "Sufyan", "Yahya ibn Sa'id al-Ansari", "Muhammad ibn Ibrahim al-Taymi", "Alqamah ibn Waqqas al-Laythi", "Umar ibn al-Khattab", "Prophet Muhammad"],
+  "parallel_occurrences": [
+    {
+      "collection": "Sahih Muslim",
+      "reference": "1907a",
+      "url": "https://sunnah.com/muslim:1907a",
+      "relationship": "parallel report with a different transmission route and slightly fuller wording"
+    }
+  ],
+  "muslim_chain_summary": "Muslim records a route through Malik, from Yahya ibn Sa'id, from Muhammad ibn Ibrahim, from Alqamah ibn Waqqas, from Umar ibn al-Khattab.",
+  "grading": [
+    {
+      "authority": "Imam al-Bukhari",
+      "grade": "Included in Sahih al-Bukhari"
+    },
+    {
+      "authority": "Imam Muslim",
+      "grade": "Included in Sahih Muslim 1907a"
+    },
+    {
+      "authority": "Scholarly status",
+      "grade": "Sahih and Muttafaqun alayh in the standard sense that both Bukhari and Muslim record it"
+    }
+  ],
+  "muntakhab_mapping": ["Ikhlas", "Kalimah and Iman", "Dawat and Tabligh"],
+  "reading_placement": ["Family Gathering", "Masjid Ta'lim", "After Salah"],
+  "family_question": "What intention should we renew before Salah, learning, work and serving our family?",
+  "research_note": "This Hadith establishes the importance of intention. It does not mean that every outwardly good action is automatically accepted without fulfilling the other conditions of Islamic practice.",
+  "verification_status": "source-checked against supplied PDF and public Bukhari/Muslim records; narrator-biography and full parallel search pending"
+}
