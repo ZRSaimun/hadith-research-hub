@@ -41,7 +41,7 @@ function card(r) {
     <div class="meta"><span>${r.collection}</span><span>Hadith ${r.reference}</span><span>${r.theme}</span></div>
     ${r.arabic ? `<div class="arabic" lang="ar">${r.arabic}</div>` : ""}
     ${r.transliteration ? `<p class="translit">${r.transliteration}</p>` : ""}
-    <div class="translation"><h3>English meaning</h3><p>${r.english}</p><h3>বাংলা অর্থ</h3><p lang="bn">${r.bangla}</p><h3>How to use it</h3><p>${r.practice}</p></div>
+    <div class="translation"><h3 data-label="english">English meaning</h3><p class="english-text">${r.english}</p><h3 data-label="bangla">বাংলা অর্থ</h3><p class="bangla-text" lang="bn">${r.bangla}</p><h3 data-label="use">How to use it</h3><p>${r.practice}</p></div>
     <div class="source"><strong>Reference:</strong> ${r.collection}, no. ${r.reference}</div>
     <p class="status">Research status: ${r.status}</p>
   </article>`;
